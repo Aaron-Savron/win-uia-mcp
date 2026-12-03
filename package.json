@@ -1,0 +1,15 @@
+{
+  "name": "win-uia-mcp",
+  "version": "0.1.0",
+  "description": "Lightweight Windows UI Automation MCP server for AI agents (list windows, inspect accessibility trees, and click/type by control name).",
+  "type": "module",
+  "bin": {
+    "win-uia-mcp": "./index.mjs"
+  },
+  "keywords": ["mcp", "windows", "ui-automation", "accessibility", "ai-agent", "svrn"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aaron-Savron/win-uia-mcp.git"
+  }
+}
